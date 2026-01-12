@@ -5,10 +5,10 @@
 ## Descrição:
 Esta é uma calculadora que permite realizar operações básicas, como:
 
-+ para adição
-- para subtração
-* para multiplicação
-/ para divisão
+'+' para adição
+'-' para subtração
+'*' para multiplicação
+'/' para divisão
 
 O código trata erros básicos, como números inválidos e evita divisão por zero.
 
